@@ -162,8 +162,7 @@ grass~rumput~84~205~x
 rumput~grass~43~188~x
 
 flower~bunga~116~213~x
-the best part~bunga~51~193~x
-bunga~flower/the best part~110~210~x
+bunga~flower~110~210~x
 
 tree~pohon~77~200~x
 pohon~tree~66~198~x
