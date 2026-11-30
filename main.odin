@@ -42,7 +42,9 @@ main :: proc() {
         fmt.print("\x1b[2K\r") // clear line and go to start
         fmt.print("\x1b[1B\x1b[2K\r") // go down one, clear line, go to start
 
-        fmt.print(fmt.tprintf("    %s", cards_in_session_order[0].front))
+        if cards_left_in_session > 0 {
+            fmt.print(fmt.tprintf("    %s", cards_in_session_order[0].front))
+        }
 
         fmt.print("\x1b[1B\x1b[2K\r") // go down one, clear line, go to start
         fmt.print("\x1b[1B\x1b[2K\r") // go down one, clear line, go to start
@@ -70,7 +72,10 @@ main :: proc() {
         
         fmt.print("\x1b[1B\x1b[2K\r") // go down one, clear line, go to start
 
-        if show_back {
+        if cards_left_in_session == 0 {
+            fmt.print("You have finished all cards for this session.")
+        }
+        else if show_back {
             fmt.print("\"y\"/\"n\" for if you knew the back or not. \"q\" to save and quit.")
         }
         else {
@@ -79,7 +84,12 @@ main :: proc() {
 
         fmt.print("\x1b[1B\x1b[2K\r") // go down one, clear line, go to start
 
+        // exit if the cards left in session has reached 0 (and when not in endless mode). Code is here so that the printed information is updated before it exits
+        if cards_left_in_session <= 0 && !endless_mode {
+            break
+        }
 
+        // get user input
         buf: [512]byte
         bytes_read, _ := os.read(os.stdin, buf[:])
         s := string(buf[:bytes_read-1])
@@ -122,17 +132,11 @@ main :: proc() {
         else if show_back do continue // if no valid input was given when the back is shown then ask for input again
 
 
-        // reduce cards left count and quit once it hits zero, if it isn't in endless mode
-
+        // update session card count
         if show_back {
             if !endless_mode do cards_left_in_session -= 1
             cards_completed_in_session += 1
         }
-
-        if cards_left_in_session <= 0 && !endless_mode {
-            break
-        }
-
         
         show_back = !show_back
     }
