@@ -1146,3 +1146,9 @@ tua~old~767~100~x
 
 medium/moderate/average~sedang~768~100~x
 sedang~medium/moderate/average~770~100~x
+
+Explain what this is.~Jelaskan apa ini.~-1~0~x
+Jelaskan apa ini.~Explain what this is.~-1~0~x
+
+It is maybe true.~Mungkin itu benar.~-1~0~x
+Mungkin itu benar.~It is maybe true.~-1~0~x
