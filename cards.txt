@@ -1,630 +1,630 @@
-common house geco (lizard)~cicak~252~348~x
-cicak~common house geco (lizard)~471~471~x
+common house geco (lizard)~cicak~247~348~x
+cicak~common house geco (lizard)~475~471~x
 
-frog~kodok~454~456~is slang, but is more commonly used
-kodok~frog~354~404~is slang, but is more commonly used
+frog~kodok~458~456~is slang, but is more commonly used
+kodok~frog~350~404~is slang, but is more commonly used
 
-is not~bukan~338~383~x
-bukan~is not~343~400~x
+is not~bukan~334~383~x
+bukan~is not~339~400~x
 
-no (verb negation)~tidak/ga~373~410~tidak is more formal, and ga is more casual
-tidak~no (verb negation)~468~468~more formal
-ga~no (verb negation)~257~348~more casual
+no (verb negation)~tidak/ga~370~410~tidak is more formal, and ga is more casual
+tidak~no (verb negation)~472~468~more formal
+ga~no (verb negation)~252~348~more casual
 
-try~coba~258~348~x
-coba~try~443~450~x
+try~coba~253~348~x
+coba~try~447~450~x
 
-I search for a banana.~Saya cari pisang.~430~443~x
-Saya cari pisang.~I search for a banana.~314~389~x
+I search for a banana.~Saya cari pisang.~434~443~x
+Saya cari pisang.~I search for a banana.~310~389~x
 
-practice~berlatih~366~393~x
-berlatih~practice~271~360~x
+practice~berlatih~362~393~x
+berlatih~practice~266~360~x
 
-learn~belajar~1~161~x
-belajar~learn~356~401~x
+learn~belajar~308~315~x
+belajar~learn~352~401~x
 
-all~semua~254~343~x
-semua~all~301~367~x
+all~semua~249~343~x
+semua~all~296~367~x
 
-universe~alam semesta~363~393~x
-alam semesta~universe~412~431~x
+universe~alam semesta~359~393~x
+alam semesta~universe~413~431~x
 
-underneath~di bawah~341~393~x
-di bawah~underneath~362~408~x
+underneath~di bawah~337~393~x
+di bawah~underneath~358~408~x
 
-defeated~dikalahkan~108~206~x
-dikalahkan~defeated~311~386~x
+defeated~dikalahkan~103~206~x
+dikalahkan~defeated~306~386~x
 
-stupid~bego~275~357~x
-bego~stupid~320~389~x
+stupid~bego~270~357~x
+bego~stupid~316~389~x
 
-change~mengganti~289~371~x
-mengganti~change~261~344~x
+change~mengganti~284~371~x
+mengganti~change~256~344~x
 
-different/the other one~lain~337~396~x
-lain~different/the other one~345~388~x
+different/the other one~lain~333~396~x
+lain~different/the other one~341~388~x
 
-or~atau~9~219~x
-atau~or~244~332~x
+or~atau~0~219~x
+atau~or~239~332~x
 
-wait (command)~tunggu~102~220~x
-tunggu~wait (command)~416~432~x
+wait (command)~tunggu~97~220~x
+tunggu~wait (command)~417~432~x
 
-waiting~menunggu~382~390~x
-menunggu~waiting~262~284~x
+waiting~menunggu~380~390~x
+menunggu~waiting~257~284~x
 
-stay~tetap tinggal~322~388~x
-tetap tinggal~stay~445~450~x
+stay~tetap tinggal~318~388~x
+tetap tinggal~stay~449~450~x
 
-protect~melindungi~324~385~x
-melindungi~protect~383~410~x
+protect~melindungi~320~385~x
+melindungi~protect~381~410~x
 
-continue~terus~432~441~x
-terus~continue~431~439~x
+continue~terus~436~441~x
+terus~continue~435~439~x
 
-stop~berhenti~300~359~x
-berhenti~stop~310~381~x
+stop~berhenti~295~359~x
+berhenti~stop~305~381~x
 
-and~dan~290~364~x
-dan~and~272~347~x
+and~dan~285~364~x
+dan~and~267~347~x
 
-store~toko~292~353~x
-toko~store~64~219~x
+store~toko~287~353~x
+toko~store~59~219~x
 
-market~pasar~360~383~x
-pasar~market~335~386~x
+market~pasar~356~383~x
+pasar~market~331~386~x
 
-to buy~beli~380~413~x
-beli~to buy~38~217~x
+to buy~beli~378~413~x
+beli~to buy~33~217~x
 
-to sell~jual~282~355~x
-jual~to sell~17~216~x
+to sell~jual~277~355~x
+jual~to sell~8~216~x
 
-money~uang~364~401~x
-uang~money~285~354~x
+money~uang~360~401~x
+uang~money~280~354~x
 
-expensive~mahal~386~399~x
-mahal~expensive~347~377~x
+expensive~mahal~384~399~x
+mahal~expensive~343~377~x
 
-cheap~morah~293~358~x
-morah~cheap~162~203~x
+cheap~morah~288~358~x
+morah~cheap~157~203~x
 
-thing (physical object)~barang~318~365~x
-barang~thing (physical object)~109~220~x
+thing (physical object)~barang~314~365~x
+barang~thing (physical object)~104~220~x
 
-something~sesuato~452~452~x
-sesuato~something~424~426~x
+something~sesuato~456~452~x
+sesuato~something~427~426~x
 
-not pleasant~ga enak~336~381~x
-ga enak~not pleasant~299~362~x
+not pleasant~ga enak~332~381~x
+ga enak~not pleasant~294~362~x
 
-machine~mesin~437~437~x
-mesin~machine~339~388~x
+machine~mesin~441~437~x
+mesin~machine~335~388~x
 
-equipment/tool/device/appliance~alat~377~402~x
-alat~equipment/tool/device/appliance~61~216~x
+equipment/tool/device/appliance~alat~375~402~x
+alat~equipment/tool/device/appliance~56~216~x
 
-computer~komputer~39~215~x
-komputer~computer~409~423~x
+computer~komputer~34~215~x
+komputer~computer~410~423~x
 
-computer program~komputer program~317~373~x
-komputer program~computer program~407~418~x
+computer program~komputer program~313~373~x
+komputer program~computer program~408~418~x
 
-inside of~di dalam~326~367~x
-di dalam~inside of~325~377~x
+inside of~di dalam~322~367~x
+di dalam~inside of~321~377~x
 
-in the middle~di tengah~212~249~x
-di tengah~in the middle~72~218~x
+in the middle~di tengah~207~249~x
+di tengah~in the middle~67~218~x
 
-gross (due to looking gross) / ticklish~geli~358~383~x
-geli~gross (due to looking gross) / ticklish~442~444~x
+gross (due to looking gross) / ticklish~geli~354~383~x
+geli~gross (due to looking gross) / ticklish~446~444~x
 
-gross (due to being dirty)~jorok~48~142~x
-jorok~gross (due to being dirty)~319~362~x
+gross (due to being dirty)~jorok~43~142~x
+jorok~gross (due to being dirty)~315~362~x
 
-person~orang~434~437~x
-orang~person~390~403~x
+person~orang~438~437~x
+orang~person~389~403~x
 
-someone~seseorang~42~214~x
-seseorang~someone~369~388~x
+someone~seseorang~37~214~x
+seseorang~someone~366~388~x
 
-have~punya~387~403~x
-punya~have~332~370~x
+have~punya~385~403~x
+punya~have~328~370~x
 
-hold~memangang~393~404~x
-memangang~hold~329~367~x
+hold~memangang~392~404~x
+memangang~hold~325~367~x
 
-contains~berisi~392~407~x
-berisi~contains~384~404~x
+contains~berisi~391~407~x
+berisi~contains~382~404~x
 
-fish~ikan~388~401~x
-ikan~fish~20~211~x
+fish~ikan~386~401~x
+ikan~fish~15~211~x
 
-sound/voice~suara~312~354~x
-suara~sound/voice~447~447~x
+sound/voice~suara~307~354~x
+suara~sound/voice~451~447~x
 
-music~musik~89~218~x
-musik~music~4~207~x
+music~musik~84~218~x
+musik~music~432~432~x
 
-sing~menyanyi~371~385~x
-menyanyi~sing~359~386~x
+sing~menyanyi~368~385~x
+menyanyi~sing~355~386~x
 
-laugh~tertawa~428~430~x
-tertawa~laugh~12~208~x
+laugh~tertawa~431~430~x
+tertawa~laugh~3~208~x
 
-arrive~datang~19~209~x
-datang~arrive~344~361~x
+arrive~datang~10~209~x
+datang~arrive~340~361~x
 
-go home~pulang~43~213~x
-pulang~go home~29~209~x
+go home~pulang~38~213~x
+pulang~go home~24~209~x
 
-grass~rumput~14~205~x
-rumput~grass~367~385~x
+grass~rumput~5~205~x
+rumput~grass~363~385~x
 
-flower~bunga~47~213~x
-bunga~flower~41~210~x
+flower~bunga~42~213~x
+bunga~flower~36~210~x
 
-tree~pohon~7~200~x
-pohon~tree~417~417~x
+tree~pohon~403~403~x
+pohon~tree~418~417~x
 
-plant/crop~tanaman~385~392~x
-tanaman~plant/crop~46~212~x
+plant/crop~tanaman~383~392~x
+tanaman~plant/crop~41~212~x
 
-can (able to)~bisa~0~197~x
-bisa~can (able to)~396~397~x
+can (able to)~bisa~365~372~x
+bisa~can (able to)~395~397~x
 
-permission~izin~370~381~x
-izin~permission~419~419~x
+permission~izin~367~381~x
+izin~permission~422~419~x
 
-using [...]~menggunakan [...]~415~419~x
-menggunakan [...]~using [...]~45~211~x
+using [...]~menggunakan [...]~416~419~x
+menggunakan [...]~using [...]~40~211~x
 
-vegetable~sayuran~28~204~x
-sayuran~vegetable~81~217~x
+vegetable~sayuran~23~204~x
+sayuran~vegetable~76~217~x
 
-fruit~buah~60~212~x
-buah~fruit~348~348~x
+fruit~buah~55~212~x
+buah~fruit~344~348~x
 
-hard (loud/harsh/material property)~keras~3~193~x
-keras~hard (loud/harsh/material property)~378~382~x
+hard (loud/harsh/material property)~keras~419~421~x
+keras~hard (loud/harsh/material property)~376~382~x
 
-soft~lembut~44~208~x
-tender~lembut~5~193~x
-delicate~lembut~13~196~x
-mild~lembut~327~335~x
-lembut~soft/tender/delicate/mild~357~362~x
+soft~lembut~39~208~x
+tender~lembut~420~420~x
+delicate~lembut~4~196~x
+mild~lembut~323~335~x
+lembut~soft/tender/delicate/mild~353~362~x
 
-difficult~sulit~2~189~x
-sulit~difficult~406~406~x
+difficult~sulit~387~392~x
+sulit~difficult~407~406~x
 
-easy~mudah~21~200~x
-mudah~easy~16~196~x
+easy~mudah~16~200~x
+mudah~easy~7~196~x
 
-stone/rock~batu~30~202~x
-batu~stone/rock~80~216~x
+stone/rock~batu~25~202~x
+batu~stone/rock~75~216~x
 
-wood~kayu~10~109~x
-kayu~wood~6~188~x
+wood~kayu~1~109~x
+kayu~wood~374~376~x
 
-planks/boards~papan~59~210~x
-papan~planks/boards~34~200~x
+planks/boards~papan~54~210~x
+papan~planks/boards~29~200~x
 
-metal~metal~35~200~x
-metal~metal~18~192~x
+metal~metal~30~200~x
+metal~metal~9~192~x
 
-metallic~metalik~23~195~x
-metalik~metallic~32~198~x
+metallic~metalik~18~195~x
+metalik~metallic~27~198~x
 
-glass (material)~kaca~99~218~x
-kaca~glass (material)~8~182~x
+glass (material)~kaca~94~218~x
+kaca~glass (material)~397~397~x
 
-powder~bubuk~27~193~x
-bubuk~powder~74~214~x
+powder~bubuk~22~193~x
+bubuk~powder~69~214~x
 
-sand~pasir~11~181~x
-pasir~sand~31~195~x
+sand~pasir~2~181~x
+pasir~sand~26~195~x
 
-sticky~lengket~67~212~x
-lengket~sticky~15~182~x
+sticky~lengket~62~212~x
+lengket~sticky~6~182~x
 
-air/aerial/atmospheric~udara~26~189~x
-udara~air/aerial/atmospheric~54~206~x
+air/aerial/atmospheric~udara~21~189~x
+udara~air/aerial/atmospheric~49~206~x
 
-soul/spirit~jiwa~22~105~x
-jiwa~soul/spirit~25~187~x
+soul/spirit~jiwa~17~105~x
+jiwa~soul/spirit~20~187~x
 
-meaning of/importance of/significance of~arti~85~216~x
-arti~meaning of/importance of/significance of~105~219~x
+meaning of/importance of/significance of~arti~80~216~x
+arti~meaning of/importance of/significance of~100~219~x
 
-color~warna~33~192~x
-warna~color~36~194~x
+color~warna~28~192~x
+warna~color~31~194~x
 
-yellow~kuning~50~203~x
-kuning~yellow~68~210~x
+yellow~kuning~45~203~x
+kuning~yellow~63~210~x
 
-gold~emas~49~201~x
-emas~gold~53~202~x
+gold~emas~44~201~x
+emas~gold~48~202~x
 
-blue~biru~78~212~x
-biru~blue~83~214~x
+blue~biru~73~212~x
+biru~blue~78~214~x
 
-orange~oranye~37~188~x
-oranye~orange~58~201~x
+orange~oranye~32~188~x
+oranye~orange~53~201~x
 
-green~hijau~73~209~x
-hijau~green~87~215~x
+green~hijau~68~209~x
+hijau~green~82~215~x
 
-red~merah~92~216~x
-merah~red~40~186~x
+red~merah~87~216~x
+merah~red~35~186~x
 
-pink~merah muda~82~211~x
-merah muda~pink~57~196~x
+pink~merah muda~77~211~x
+merah muda~pink~52~196~x
 
-dark red~merah tua~98~216~x
-merah tua~dark red~103~218~x
+dark red~merah tua~93~216~x
+merah tua~dark red~98~218~x
 
-white~putih~71~116~x
-putih~white~51~191~x
+white~putih~66~116~x
+putih~white~46~191~x
 
-black~hitam~75~205~x
-hitam~black~107~218~x
+black~hitam~70~205~x
+hitam~black~102~218~x
 
-gray~abu-abu~111~219~x
-abu-abu~gray~69~198~x
+gray~abu-abu~106~219~x
+abu-abu~gray~64~198~x
 
-friend~teman~55~188~x
-teman~friend~56~188~x
+friend~teman~50~188~x
+teman~friend~51~188~x
 
-group/category~kelompok~52~184~x
-kelompok~group/category~96~211~x
+group/category~kelompok~47~184~x
+kelompok~group/category~91~211~x
 
-society~masysrakat~86~207~x
-masysrakat~society~90~209~x
+society~masysrakat~81~207~x
+masysrakat~society~85~209~x
 
-team~tim~65~192~x
-tim~team~95~210~x
+team~tim~60~192~x
+tim~team~90~210~x
 
-ear~telinga~91~208~x
-telinga~ear~76~197~x
+ear~telinga~86~208~x
+telinga~ear~71~197~x
 
-listen~mendengarkan~88~204~x
-mendengarkan~listen~63~185~x
+listen~mendengarkan~83~204~x
+mendengarkan~listen~58~185~x
 
-pay attention/notice~memperhatikan~66~187~x
-memperhatikan~pay attention/notice~112~216~x
+pay attention/notice~memperhatikan~61~187~x
+memperhatikan~pay attention/notice~107~216~x
 
-if~jika~77~188~x
-jika~if~70~182~x
+if~jika~72~188~x
+jika~if~65~182~x
 
-sleep~tidur~79~188~x
-tidur~sleep~97~198~x
+sleep~tidur~74~188~x
+tidur~sleep~92~198~x
 
-to rest~beristirahat~124~218~x
-beristirahat~to rest~84~186~x
+to rest~beristirahat~119~218~x
+beristirahat~to rest~79~186~x
 
-to relax~bersantai~110~205~x
-bersantai~to relax~100~195~x
+to relax~bersantai~105~205~x
+bersantai~to relax~95~195~x
 
-head~kepala~93~189~x
-kepala~head~101~195~x
+head~kepala~88~189~x
+kepala~head~96~195~x
 
-mind/thought~pikiran~104~197~x
-pikiran~mind/thought~94~180~x
+mind/thought~pikiran~99~197~x
+pikiran~mind/thought~89~180~x
 
-think/concider~memikiran~120~200~x
-memikiran~think/concider~106~181~x
+think/concider~memikiran~115~200~x
+memikiran~think/concider~101~181~x
 
-rule~aturan~150~210~x
-aturan~rule~144~204~x
+rule~aturan~145~210~x
+aturan~rule~139~204~x
 
-law~hukum~129~187~x
-hukum~law~133~190~x
+law~hukum~124~187~x
+hukum~law~128~190~x
 
-clothing~pakaian~169~198~x
-pakaian~clothing~178~199~x
+clothing~pakaian~164~198~x
+pakaian~clothing~173~199~x
 
-pants~celana~24~24~x
-celana~pants~62~100~x
+pants~celana~19~24~x
+celana~pants~57~100~x
 
-shirt~kemeja~113~100~x
-kemeja~shirt~114~100~x
+shirt~kemeja~108~100~x
+kemeja~shirt~109~100~x
 
-skirt~rok~115~100~x
-rok~skirt~116~100~x
+skirt~rok~110~100~x
+rok~skirt~111~100~x
 
-mantel~coat~117~100~x
-coat~mantel~118~100~x
+mantel~coat~112~100~x
+coat~mantel~113~100~x
 
-shoes~sepatu~119~100~x
-sepatu~shoes~121~100~x
+shoes~sepatu~114~100~x
+sepatu~shoes~116~100~x
 
-t-shirt~kaus~122~100~x
-kaus~t-shirt~123~100~x
+t-shirt~kaus~117~100~x
+kaus~t-shirt~118~100~x
 
-cloth/fabric~kain~125~100~x
-kain~cloth/fabric~126~100~x
+cloth/fabric~kain~120~100~x
+kain~cloth/fabric~121~100~x
 
-private~pribadi~127~100~x
-pribadi~private~128~100~x
+private~pribadi~122~100~x
+pribadi~private~123~100~x
 
-hidden/secret~tersembunyi~130~100~x
-tersembunyi~hidden/secret~131~100~x
+hidden/secret~tersembunyi~125~100~x
+tersembunyi~hidden/secret~126~100~x
 
-cold~dingin~132~100~x
-dingin~cold~134~100~x
+cold~dingin~127~100~x
+dingin~cold~129~100~x
 
-frozen~beku~135~100~x
-beku~frozen~136~100~x
+frozen~beku~130~100~x
+beku~frozen~131~100~x
 
-raw~mentah~137~100~x
-mentah~raw~138~100~x
+raw~mentah~132~100~x
+mentah~raw~133~100~x
 
-small~kecil~139~100~x
-kecil~small~140~100~x
+small~kecil~134~100~x
+kecil~small~135~100~x
 
-young~muda~141~100~x
-muda~young~142~100~x
+young~muda~136~100~x
+muda~young~137~100~x
 
-short~pendek~143~100~x
-pendek~short~145~100~x
+short~pendek~138~100~x
+pendek~short~140~100~x
 
-tidak penting~unimportant~146~100~x
-unimportant~tidak penting~147~100~x
+tidak penting~unimportant~141~100~x
+unimportant~tidak penting~142~100~x
 
-part (ex: one part of the puzzle)~bagian~148~100~x
-bagian~part (ex: one part of the puzzle)~149~100~x
+part (ex: one part of the puzzle)~bagian~143~100~x
+bagian~part (ex: one part of the puzzle)~144~100~x
 
-rope~tali~151~100~x
-tali~rope~152~100~x
+rope~tali~146~100~x
+tali~rope~147~100~x
 
-hair~rambut~153~100~x
-rambut~hair~154~100~x
+hair~rambut~148~100~x
+rambut~hair~149~100~x
 
-fur~bulu~155~100~x
-bulu~fur~156~100~x
+fur~bulu~150~100~x
+bulu~fur~151~100~x
 
-flexible~fleksibel~157~100~x
-fleksibel~flexible~158~100~x
+flexible~fleksibel~152~100~x
+fleksibel~flexible~153~100~x
 
-paper~kertas~159~100~x
-kertas~paper~160~100~x
+paper~kertas~154~100~x
+kertas~paper~155~100~x
 
-tissue paper~kertas tisu~161~100~x
-kertas tisu~tissue paper~163~100~x
+tissue paper~kertas tisu~156~100~x
+kertas tisu~tissue paper~158~100~x
 
-card~kartu~164~100~x
-kartu~card~165~100~x
+card~kartu~159~100~x
+kartu~card~160~100~x
 
-book~buku~166~100~x
-buku~book~167~100~x
+book~buku~161~100~x
+buku~book~162~100~x
 
-website~situs web~168~100~x
-situs web~website~170~100~x
+website~situs web~163~100~x
+situs web~website~165~100~x
 
-right/true/correct~benar~171~100~x
-benar~right/true/correct~172~100~x
+right/true/correct~benar~166~100~x
+benar~right/true/correct~167~100~x
 
-at [location]~di [location]~173~100~x
-di [location]~at [location]~174~100~x
+at [location]~di [location]~168~100~x
+di [location]~at [location]~169~100~x
 
-to [location]~ke [location]~175~100~x
-ke [location]~to [location]~176~100~x
+to [location]~ke [location]~170~100~x
+ke [location]~to [location]~171~100~x
 
-hand~tangan~177~100~x
-tangan~hand~179~100~x
+hand~tangan~172~100~x
+tangan~hand~174~100~x
 
-arm~lengan~180~100~x
-lengan~arm~181~100~x
+arm~lengan~175~100~x
+lengan~arm~176~100~x
 
-finger~jari~182~100~x
-jari~finger~183~100~x
+finger~jari~177~100~x
+jari~finger~178~100~x
 
-to touch~menyentuh~184~100~x
-menyentuh~to touch~185~100~x
+to touch~menyentuh~179~100~x
+menyentuh~to touch~180~100~x
 
-look~lihat~186~100~x
-lihat~look~187~100~x
+look~lihat~181~100~x
+lihat~look~182~100~x
 
-read~membaca~188~100~x
-membaca~read~189~100~x
+read~membaca~183~100~x
+membaca~read~184~100~x
 
-eye/eyes~mata~190~100~x
-mata~eye/eyes~191~100~x
+eye/eyes~mata~185~100~x
+mata~eye/eyes~186~100~x
 
-hole~lubang~192~100~x
-lubang~hole~193~100~x
+hole~lubang~187~100~x
+lubang~hole~188~100~x
 
-window~jendela~194~100~x
-jendela~window~195~100~x
+window~jendela~189~100~x
+jendela~window~190~100~x
 
-door~pintu~196~100~x
-pintu~door~197~100~x
+door~pintu~191~100~x
+pintu~door~192~100~x
 
-dirt/filth~kotoran~198~100~x
-kotoran~dirt/filth~199~100~x
+dirt/filth~kotoran~193~100~x
+kotoran~dirt/filth~194~100~x
 
-country~negara~200~100~x
-negara~country~201~100~x
+country~negara~195~100~x
+negara~country~196~100~x
 
-world~dunia~202~100~x
-dunia~world~203~100~x
+world~dunia~197~100~x
+dunia~world~198~100~x
 
-mom~mama/mami/ibu~204~100~x
-mama~mom~205~100~x
-mami/ibu~mom~206~100~x
-ibu~mom~207~100~x
+mom~mama/mami/ibu~199~100~x
+mama~mom~200~100~x
+mami/ibu~mom~201~100~x
+ibu~mom~202~100~x
 
-dad~papa/ayah~208~100~x
-papa~dad~209~100~x
-ayah~dad~210~100~x
+dad~papa/ayah~203~100~x
+papa~dad~204~100~x
+ayah~dad~205~100~x
 
-grandma~nenek~211~100~x
-nenek~grandma~213~100~x
+grandma~nenek~206~100~x
+nenek~grandma~208~100~x
 
-grandpa~kakek~214~100~x
-kakek~grandpa~215~100~x
+grandpa~kakek~209~100~x
+kakek~grandpa~210~100~x
 
-money~uang~216~100~x
-uang~money~217~100~x
+money~uang~211~100~x
+uang~money~212~100~x
 
-rupiah~rupiah~218~100~x
-rupiah~rupiah~219~100~x
+rupiah~rupiah~213~100~x
+rupiah~rupiah~214~100~x
 
-valuable~berharga~220~100~x
-berharga~valuable~221~100~x
+valuable~berharga~215~100~x
+berharga~valuable~216~100~x
 
-I (everyday word)~saya~222~100~x
-saya~I~223~100~everyday word for "I" that can be used anywhere
+I (everyday word)~saya~217~100~x
+saya~I~218~100~everyday word for "I" that can be used anywhere
 
-I (more intimate)~aku~224~100~x
-aku~I~225~100~more intimate word for "I" that is used more within families and such
+I (more intimate)~aku~219~100~x
+aku~I~220~100~more intimate word for "I" that is used more within families and such
 
-we (excluding listener)~kami~226~100~x
-kami~we~227~100~excludes the listener
+we (excluding listener)~kami~221~100~x
+kami~we~222~100~excludes the listener
 
-we (including listener)~kita~228~100~x
-kita~we~229~100~includes the listener
+we (including listener)~kita~223~100~x
+kita~we~224~100~includes the listener
 
-eat~makan~230~100~x
-makan~eat~231~100~x
+eat~makan~225~100~x
+makan~eat~226~100~x
 
-food~makanan~232~100~x
-makanan~food~233~100~x
+food~makanan~227~100~x
+makanan~food~228~100~x
 
-to drink~minum~234~100~x
-minum~to drink~235~100~x
+to drink~minum~229~100~x
+minum~to drink~230~100~x
 
-a beverage~minuman~236~100~x
-minuman~a beverage~237~100~x
+a beverage~minuman~231~100~x
+minuman~a beverage~232~100~x
 
-dead~mati~238~100~x
-mati~dead~239~100~x
+dead~mati~233~100~x
+mati~dead~234~100~x
 
-kill~membunuh~240~100~x
-membunuh~kill~241~100~x
+kill~membunuh~235~100~x
+membunuh~kill~236~100~x
 
-butt~pantat~242~100~x
-pantat~butt~243~100~x
+butt~pantat~237~100~x
+pantat~butt~238~100~x
 
-behind~di belakang~245~100~x
-di belakang~behind~246~100~x
+behind~di belakang~240~100~x
+di belakang~behind~241~100~x
 
-back (body part)~pungung~247~100~x
-pungung~back (body part)~248~100~x
+back (body part)~pungung~242~100~x
+pungung~back (body part)~243~100~x
 
-moon~bulan~249~100~x
-bulan~moon~250~100~x
+moon~bulan~244~100~x
+bulan~moon~245~100~x
 
-star~bintang~251~100~x
-bintang~star~253~100~x
+star~bintang~246~100~x
+bintang~star~248~100~x
 
-fun~menyenangkan~255~100~x
-menyenangkan~fun~256~100~x
+fun~menyenangkan~250~100~x
+menyenangkan~fun~251~100~x
 
-lucu~funny/amusing~259~100~x
-funny~lucu~260~100~x
-amusing~lucu~263~100~x
+lucu~funny/amusing~254~100~x
+funny~lucu~255~100~x
+amusing~lucu~258~100~x
 
-entertainment~hiburan~264~100~x
-hiburan~entertainment~265~100~x
+entertainment~hiburan~259~100~x
+hiburan~entertainment~260~100~x
 
-hobby~hobi~266~100~x
-hobi~hobby~267~100~x
+hobby~hobi~261~100~x
+hobi~hobby~262~100~x
 
-play~bermain~268~100~x
-bermain~play~269~100~x
+play~bermain~263~100~x
+bermain~play~264~100~x
 
-a lot~banyak~270~100~x
-banyak~a lot~273~100~x
+a lot~banyak~265~100~x
+banyak~a lot~268~100~x
 
-amount~jumlah~274~100~x
-jumlah~amount~276~100~x
+amount~jumlah~269~100~x
+jumlah~amount~271~100~x
 
-number~nomor~277~100~x
-nomor~number~278~100~x
+number~nomor~272~100~x
+nomor~number~273~100~x
 
-tens~puluhan~279~100~x
-puluhan~tens~280~100~x
+tens~puluhan~274~100~x
+puluhan~tens~275~100~x
 
-hundreds~ratusan~281~100~x
-ratusan~hundreds~283~100~x
+hundreds~ratusan~276~100~x
+ratusan~hundreds~278~100~x
 
-thousands~ribuan~284~100~x
-ribuan~thousands~286~100~x
+thousands~ribuan~279~100~x
+ribuan~thousands~281~100~x
 
-first~pertama~287~100~x
-pertama~first~288~100~x
+first~pertama~282~100~x
+pertama~first~283~100~x
 
-n:th [second third (first)]~ke(n) [kedua ketiga (pertama)]~291~100~x
-ke(n) [kedua ketiga (pertama)]~n:th [second third (first)]~294~100~x
+n:th [second third (first)]~ke(n) [kedua ketiga (pertama)]~286~100~x
+ke(n) [kedua ketiga (pertama)]~n:th [second third (first)]~289~100~x
 
-0~nol~295~100~x
-nol~0~296~100~x
+0~nol~290~100~x
+nol~0~291~100~x
 
-1~satu~297~100~x
-satu~1~298~100~x
+1~satu~292~100~x
+satu~1~293~100~x
 
-2~dua~302~100~x
-dua~2~303~100~x
+2~dua~297~100~x
+dua~2~298~100~x
 
-3~tiga~304~100~x
-tiga~3~305~100~x
+3~tiga~299~100~x
+tiga~3~300~100~x
 
-4~empat~306~100~x
-empat~4~307~100~x
+4~empat~301~100~x
+empat~4~302~100~x
 
-5~lima~308~100~x
-lima~5~309~100~x
+5~lima~303~100~x
+lima~5~304~100~x
 
-6~enam~313~100~x
-enam~6~315~100~x
+6~enam~309~100~x
+enam~6~311~100~x
 
-7~tujuh~316~100~x
-tujuh~7~321~100~x
+7~tujuh~312~100~x
+tujuh~7~317~100~x
 
-8~delapan~323~100~x
-delapan~8~328~100~x
+8~delapan~319~100~x
+delapan~8~324~100~x
 
-9~sembilan~330~100~x
-sembilan~9~331~100~x
+9~sembilan~326~100~x
+sembilan~9~327~100~x
 
-10~sepuluh~333~100~x
-sepuluh~10~334~100~x
+10~sepuluh~329~100~x
+sepuluh~10~330~100~x
 
-10~sepuluh~340~100~x
-sepuluh~10~342~100~x
+10~sepuluh~336~100~x
+sepuluh~10~338~100~x
 
-20~dua puluh~346~100~x
-dua puluh~20~349~100~x
+20~dua puluh~342~100~x
+dua puluh~20~345~100~x
 
-30~tiga puluh~350~100~x
-tiga puluh~30~351~100~x
+30~tiga puluh~346~100~x
+tiga puluh~30~347~100~x
 
-100~seratus~352~100~x
-seratus~100~353~100~x
+100~seratus~348~100~x
+seratus~100~349~100~x
 
-200~dua ratus~355~100~x
-dua ratus~200~361~100~x
+200~dua ratus~351~100~x
+dua ratus~200~357~100~x
 
-300~tiga ratus~365~100~x
-tiga ratus~300~368~100~x
+300~tiga ratus~361~100~x
+tiga ratus~300~364~100~x
 
-1 000~seribu~372~100~x
-seribu~1 000~374~100~x
+1 000~seribu~369~100~x
+seribu~1 000~371~100~x
 
-2 000~dua ribu~375~100~x
-dua ribu~2 000~376~100~x
+2 000~dua ribu~372~100~x
+dua ribu~2 000~373~100~x
 
-3 000~tiga ribu~379~100~x
-tiga ribu~3 000~381~100~x
+3 000~tiga ribu~377~100~x
+tiga ribu~3 000~379~100~x
 
-1 000 000~sejuta~389~100~x
-sejuta~1 000 000~391~100~x
+1 000 000~sejuta~388~100~x
+sejuta~1 000 000~390~100~x
 
-2 000 000~dua juta~394~100~x
-dua juta~2 000 000~395~100~x
+2 000 000~dua juta~393~100~x
+dua juta~2 000 000~394~100~x
 
-3 000 000~tiga juta~397~100~x
+3 000 000~tiga juta~396~100~x
 tiga juta~3 000 000~398~100~x
 
 1 000 000 000~semiliar~399~100~x
@@ -633,522 +633,528 @@ semiliar~1 000 000 000~400~100~x
 2 000 000 000~dua miliar~401~100~x
 dua miliar~2 000 000 000~402~100~x
 
-3 000 000 000~tiga miliar~403~100~x
-tiga miliar~3 000 000 000~404~100~x
+3 000 000 000~tiga miliar~404~100~x
+tiga miliar~3 000 000 000~405~100~x
 
-once~sekali~405~100~x
-sekali~once~408~100~x
+once~sekali~406~100~x
+sekali~once~409~100~x
 
-twice~dua kali~410~100~x
-dua kali~twice~411~100~x
+twice~dua kali~411~100~x
+dua kali~twice~412~100~x
 
-three times~tiga kali~413~100~x
-tiga kali~three times~414~100~x
+three times~tiga kali~414~100~x
+tiga kali~three times~415~100~x
 
-n multiplied by n~n kali n~418~100~x
-n kali n~n multiplied by n~420~100~x
+n multiplied by n~n kali n~421~100~x
+n kali n~n multiplied by n~423~100~x
 
-plus~tambah~421~100~x
-tambah~plus~422~100~x
+plus~tambah~424~100~x
+tambah~plus~425~100~x
 
-minus~kurang~423~100~x
-kurang~minus~425~100~x
+minus~kurang~426~100~x
+kurang~minus~428~100~x
 
-equals (math)~sama dengan~426~100~x
-sama dengan~equals (math)~427~100~x
+equals (math)~sama dengan~429~100~x
+sama dengan~equals (math)~430~100~x
 
-strange/odd/peculiar~aneh~429~100~x
-aneh~strange/odd/peculiar~433~100~x
+strange/odd/peculiar~aneh~433~100~x
+aneh~strange/odd/peculiar~437~100~x
 
-unexpected~tidak terduga~435~100~can not use "terduga"
-tidak terduga~unexpected~436~100~can not use "terduga"
+unexpected~tidak terduga~439~100~can not use "terduga"
+tidak terduga~unexpected~440~100~can not use "terduga"
 
-pathway~jalur~438~100~x
-jalur~pathway~439~100~x
+pathway~jalur~442~100~x
+jalur~pathway~443~100~x
 
-method~metode~440~100~x
-metode~method~441~100~x
+method~metode~444~100~x
+metode~method~445~100~x
 
-nose~hidung~444~100~x
-hidung~nose~446~100~x
+nose~hidung~448~100~x
+hidung~nose~450~100~x
 
-hill~bukit~448~100~x
-bukit~hill~449~100~x
+hill~bukit~452~100~x
+bukit~hill~453~100~x
 
-tombol~button/switch/knob~450~100~x
-button~tombol~451~100~x
-switch~tombol~453~100~x
-knob~tombol~455~100~x
+tombol~button/switch/knob~454~100~x
+button~tombol~455~100~x
+switch~tombol~457~100~x
+knob~tombol~459~100~x
 
-this~ini~456~100~x
-ini~this~457~100~x
+this~ini~460~100~x
+ini~this~461~100~x
 
-that~itu~458~100~x
-itu~that~459~100~x
+that~itu~462~100~x
+itu~that~463~100~x
 
-name~nama~460~100~x
-nama~name~461~100~x
+name~nama~464~100~x
+nama~name~465~100~x
 
-word~kata~462~100~x
-kata~word~463~100~x
+word~kata~466~100~x
+kata~word~467~100~x
 
-foot/leg/toe~kaki~464~100~x
-kaki~foot/leg/toe~465~100~x
+foot/leg/toe~kaki~468~100~x
+kaki~foot/leg/toe~469~100~x
 
-love~cinta~466~100~usually romantic
-cinta~love~467~100~usually romantic
+love~cinta~470~100~usually romantic
+cinta~love~471~100~usually romantic
 
-like~suka~469~100~x
-suka~like~470~100~x
+like~suka~473~100~x
+suka~like~474~100~x
 
-he she it they(singular) (third person pronoun)~dia~472~100~x
-dia~he she it they(singular) (third person pronoun)~473~100~x
+he she it they(singular) (third person pronoun)~dia~476~100~x
+dia~he she it they(singular) (third person pronoun)~477~100~x
 
-start~mulai~474~100~x
-mulai~start~475~100~x
+start~mulai~478~100~x
+mulai~start~479~100~x
 
-open~buka~476~100~x
-buka~open~477~100~x
+open~buka~480~100~x
+buka~open~481~100~x
 
-turn on~menyalakan~478~100~x
-menyalakan~turn on~479~100~x
+turn on~menyalakan~482~100~x
+menyalakan~turn on~483~100~x
 
-beginning~awal~480~100~x
-awal~beginning~481~100~x
+beginning~awal~484~100~x
+awal~beginning~485~100~x
 
-mistake~kesalahan~482~100~x
-kesalahan~mistake~483~100~x
+mistake~kesalahan~486~100~x
+kesalahan~mistake~487~100~x
 
-broken/damaged/ruined~rusak~484~100~x
-rusak~broken/damaged/ruined~485~100~x
+broken/damaged/ruined~rusak~488~100~x
+rusak~broken/damaged/ruined~489~100~x
 
-to break/damage/ruin~merusak~486~100~x
-merusak~to break/damage/ruin~487~100~x
+to break/damage/ruin~merusak~490~100~x
+merusak~to break/damage/ruin~491~100~x
 
-create~membuat~488~100~x
-membuat~create~489~100~x
+create~membuat~492~100~x
+membuat~create~493~100~x
 
-to work~bekerja~490~100~x
-bekerja~to work~491~100~x
+to work~bekerja~494~100~x
+bekerja~to work~495~100~x
 
-(resembling a) rod/stick/stem~(seperti) batang~492~100~x
-(seperti) batang~(resembling a) rod/stick/stem~493~100~x
+(resembling a) rod/stick/stem~(seperti) batang~496~100~x
+(seperti) batang~(resembling a) rod/stick/stem~497~100~x
 
-rice~nasi~494~100~x
-nasi~rice~495~100~x
+rice~nasi~498~100~x
+nasi~rice~499~100~x
 
-pasta~pasta~496~100~x
-pasta~pasta~497~100~x
+pasta~pasta~500~100~x
+pasta~pasta~501~100~x
 
-bread~roti~498~100~x
-roti~bread~499~100~x
+bread~roti~502~100~x
+roti~bread~503~100~x
 
-noodles~mie~500~100~x
-mie~noodles~501~100~x
+noodles~mie~504~100~x
+mie~noodles~505~100~x
 
-to give~memberi~502~100~x
-memberi~to give~503~100~x
+to give~memberi~506~100~x
+memberi~to give~507~100~x
 
-put down / place~meletakkan~504~100~x
-meletakkan~put down / place~505~100~x
+put down / place~meletakkan~508~100~x
+meletakkan~put down / place~509~100~x
 
-emotion / emotional~emosi~506~100~x
-emosi~emotion / emotional~507~100~x
+emotion / emotional~emosi~510~100~x
+emosi~emotion / emotional~511~100~x
 
-feel~merasa~508~100~x
-merasa~feel~509~100~x
+feel~merasa~512~100~x
+merasa~feel~513~100~x
 
-heart~jantung~510~100~x
-jantung~heart~511~100~x
+heart~jantung~514~100~x
+jantung~heart~515~100~x
 
-close (verb: to close a container)~tutup~512~100~x
-tutup~close (verb: to close a container)~513~100~x
+close (verb: to close a container)~tutup~516~100~x
+tutup~close (verb: to close a container)~517~100~x
 
-tip/end/point/extremity~ujung~514~100~x
-ujung~tip/end/point/extremity~515~100~x
+tip/end/point/extremity~ujung~518~100~x
+ujung~tip/end/point/extremity~519~100~x
 
-turn off~mematikan~516~100~x
-mematikan~turn off~517~100~x
+turn off~mematikan~520~100~x
+mematikan~turn off~521~100~x
 
-finish~selesai~518~100~x
-selesai~finish~519~100~x
+finish~selesai~522~100~x
+selesai~finish~523~100~x
 
-insect~serangga~520~100~x
-serangga~insect~521~100~x
+insect~serangga~524~100~x
+serangga~insect~525~100~x
 
-nearby~di dekat~522~100~x
-di dekat~nearby~523~100~x
+nearby~di dekat~526~100~x
+di dekat~nearby~527~100~x
 
-next to~di sebelah~524~100~x
-di sebelah~next to~525~100~x
+next to~di sebelah~528~100~x
+di sebelah~next to~529~100~x
 
-container~wadah~526~100~x
-wadah~container~527~100~x
+container~wadah~530~100~x
+wadah~container~531~100~x
 
-bag/purse~tas~528~100~x
-tas~bag/purse~529~100~x
+bag/purse~tas~532~100~x
+tas~bag/purse~533~100~x
 
-box/case/drawer/container~kotak~530~100~x
-kotak~box/case/drawer/container~531~100~x
+box/case/drawer/container~kotak~534~100~x
+kotak~box/case/drawer/container~535~100~x
 
-bowl/cup/mug~mangkuk~532~100~x
-mangkuk~bowl/cup/mug~533~100~x
+bowl/cup/mug~mangkuk~536~100~x
+mangkuk~bowl/cup/mug~537~100~x
 
-drinking glass~gelas~534~100~x
-gelas~drinking glass~535~100~x
+drinking glass~gelas~538~100~x
+gelas~drinking glass~539~100~x
 
-successfully xyz~berhasil xyz~536~100~x
-berhasil xyz~successfully xyz~537~100~x
+successfully xyz~berhasil xyz~540~100~x
+berhasil xyz~successfully xyz~541~100~x
 
-happy~bahagia~538~100~x
-bahagia~happy~539~100~x
+happy~bahagia~542~100~x
+bahagia~happy~543~100~x
 
-smart/good~pintar~540~100~"pinter" used in daily speech
-pintar~smart/good~541~100~"pinter" used in daily speech
+smart/good~pintar~544~100~"pinter" used in daily speech
+pintar~smart/good~545~100~"pinter" used in daily speech
 
-good~bagus~542~100~x
-bagus~good~543~100~x
+good~bagus~546~100~x
+bagus~good~547~100~x
 
-same~sama~544~100~x
-sama~same~545~100~x
+same~sama~548~100~x
+sama~same~549~100~x
 
-similar~mirip~546~100~x
-mirip~similar~547~100~x
+similar~mirip~550~100~x
+mirip~similar~551~100~x
 
-hot~panas~548~100~x
-panas~hot~549~100~x
+hot~panas~552~100~x
+panas~hot~553~100~x
 
-fire~api~550~100~x
-api~fire~551~100~x
+fire~api~554~100~x
+api~fire~555~100~x
 
-layer~lapisan~552~100~x
-lapisan~layer~553~100~x
+layer~lapisan~556~100~x
+lapisan~layer~557~100~x
 
-shell~kerang~554~100~x
-kerang~shell~555~100~x
+shell~kerang~558~100~x
+kerang~shell~559~100~x
 
-boundary~batas~556~100~x
-batas~boundary~557~100~x
+boundary~batas~560~100~x
+batas~boundary~561~100~x
 
-what?~apa?~558~100~x
-apa?~what?~559~100~x
+what?~apa?~562~100~x
+apa?~what?~563~100~x
 
-who?~siapa?~560~100~x
-siapa?~who?~561~100~x
+who?~siapa?~564~100~x
+siapa?~who?~565~100~x
 
-when?~kapan?~562~100~x
-kapan?~when?~563~100~x
+when?~kapan?~566~100~x
+kapan?~when?~567~100~x
 
-where?~di mana?~564~100~x
-di mana?~where?~565~100~x
+where?~di mana?~568~100~x
+di mana?~where?~569~100~x
 
-where to?~ke mana?~566~100~x
-ke mana?~where to?~567~100~x
+where to?~ke mana?~570~100~x
+ke mana?~where to?~571~100~x
 
-where from?~dari mana?~568~100~x
-dari mana?~where from?~569~100~x
+where from?~dari mana?~572~100~x
+dari mana?~where from?~573~100~x
 
-why?~mengapa/kenapa~570~100~x
-mengapa~why?~571~100~x
-kenapa~why?~572~100~x
+why?~mengapa/kenapa~574~100~x
+mengapa~why?~575~100~x
+kenapa~why?~576~100~x
 
-how?~bagaimana?~573~100~x
-bagaimana?~how?~574~100~x
+how?~bagaimana?~577~100~x
+bagaimana?~how?~578~100~x
 
-how much/many~berapa~575~100~berapa besar = how big. berapa harganya = how much is it. berapa lamar = how long (duration). etc
-berapa~how much/many~576~100~berapa besar = how big. berapa harganya = how much is it. berapa lamar = how long (duration). etc
+how much/many~berapa~579~100~berapa besar = how big. berapa harganya = how much is it. berapa lamar = how long (duration). etc
+berapa~how much/many~580~100~berapa besar = how big. berapa harganya = how much is it. berapa lamar = how long (duration). etc
 
-really?~benarkah?~577~100~x
-benarkah?~really?~578~100~x
+really?~benarkah?~581~100~x
+benarkah?~really?~582~100~x
 
-above~di atas~579~100~x
-di atas~above~580~100~x
+above~di atas~583~100~x
+di atas~above~584~100~x
 
-body/trunk~tubuh~581~100~x
-tubuh~body/trunk~582~100~x
+body/trunk~tubuh~585~100~x
+tubuh~body/trunk~586~100~x
 
-shape/design~bentuk~583~100~x
-bentuk~shape/design~584~100~x
+shape/design~bentuk~587~100~x
+bentuk~shape/design~588~100~x
 
-circle~lingkaran~585~100~x
-lingkaran~circle~586~100~x
+circle~lingkaran~589~100~x
+lingkaran~circle~590~100~x
 
-triangle~segi tiga~587~100~x
-segi tiga~triangle~588~100~x
+triangle~segi tiga~591~100~x
+segi tiga~triangle~592~100~x
 
-hexagon~segi enam~589~100~x
-segi enam~hexagon~590~100~x
+hexagon~segi enam~593~100~x
+segi enam~hexagon~594~100~x
 
-square~persegi~591~100~x
-persegi~square~592~100~x
+square~persegi~595~100~x
+persegi~square~596~100~x
 
-bola~ball/sphere~593~100~x
-ball/sphere~bola~594~100~x
+bola~ball/sphere~597~100~x
+ball/sphere~bola~598~100~x
 
-siklus~cycle~595~100~x
-cycle~siklus~596~100~x
+siklus~cycle~599~100~x
+cycle~siklus~600~100~x
 
-bicycle~sepeda~597~100~x
-sepeda~bicycle~598~100~x
+bicycle~sepeda~601~100~x
+sepeda~bicycle~602~100~x
 
-new/recent/fresh/modern~baru~599~100~x
-baru~new/recent/fresh/modern~600~100~x
+new/recent/fresh/modern~baru~603~100~x
+baru~new/recent/fresh/modern~604~100~x
 
-you (singular)~kamu~601~100~x
-kamu~you (singular)~602~100~x
+you (singular)~kamu~605~100~x
+kamu~you (singular)~606~100~x
 
-you (plural)~mereka~603~100~x
-mereka~you (plural)~604~100~x
+you (plural)~mereka~607~100~x
+mereka~you (plural)~608~100~x
 
-wall~dinding~605~100~x
-dinding~wall~606~100~x
+wall~dinding~609~100~x
+dinding~wall~610~100~x
 
-image/picture/drawing/photo/illustration~gambar~607~100~x
-gambar~image/picture/drawing/photo/illustration~608~100~x
+image/picture/drawing/photo/illustration~gambar~611~100~x
+gambar~image/picture/drawing/photo/illustration~612~100~x
 
-symbol~simbol~609~100~x
-simbol~symbol~610~100~x
+symbol~simbol~613~100~x
+simbol~symbol~614~100~x
 
-know~tahu~611~100~x
-tahu~know~612~100~x
+know~tahu~615~100~x
+tahu~know~616~100~x
 
-forget~lupa~613~100~x
-lupa~forget~614~100~x
+forget~lupa~617~100~x
+lupa~forget~618~100~x
 
-dog~anjing~615~100~x
-anjing~dog~616~100~x
+dog~anjing~619~100~x
+anjing~dog~620~100~x
 
-cat~kucing~617~100~x
-kucing~cat~618~100~x
+cat~kucing~621~100~x
+kucing~cat~622~100~x
 
-fox~rubah~619~100~x
-rubah~fox~620~100~x
+fox~rubah~623~100~x
+rubah~fox~624~100~x
 
-animal~hewan~621~100~x
-hewan~animal~622~100~x
+animal~hewan~625~100~x
+hewan~animal~626~100~x
 
-large~besar~623~100~x
-besar~large~624~100~x
+large~besar~627~100~x
+besar~large~628~100~x
 
-very xyz~xyz banget/amat~625~100~x
-xyz banget/amat~very xyz~626~100~x
+very xyz~xyz banget/amat~629~100~x
+xyz banget/amat~very xyz~630~100~x
 
-size/measurement~ukuran~627~100~x
-ukuran~size/measurement~628~100~x
+size/measurement~ukuran~631~100~x
+ukuran~size/measurement~632~100~x
 
-light/lamp~lampu~629~100~x
-lampu~light/lamp~630~100~x
+light/lamp~lampu~633~100~x
+lampu~light/lamp~634~100~x
 
-bright~terang~631~100~x
-terang~bright~632~100~x
+bright~terang~635~100~x
+terang~bright~636~100~x
 
-sun~matahari~633~100~x
-matahari~sun~634~100~x
+sun~matahari~637~100~x
+matahari~sun~638~100~x
 
-furniture~mebel~635~100~x
-mebel~furniture~636~100~x
+furniture~mebel~639~100~x
+mebel~furniture~640~100~x
 
-flat/even/level~datar~637~100~x
-datar~flat/even/level~638~100~x
+flat/even/level~datar~641~100~x
+datar~flat/even/level~642~100~x
 
-bed~tempat tidur~639~100~literally means "sleeping spot"
-tempat tidur~bed~640~100~literally means "sleeping spot"
+bed~tempat tidur~643~100~literally means "sleeping spot"
+tempat tidur~bed~644~100~literally means "sleeping spot"
 
-table~meja~641~100~x
-meja~table~642~100~x
+table~meja~645~100~x
+meja~table~646~100~x
 
-sugary/cute~manis~643~100~x
-manis~sugary/cute~644~100~x
+sugary/cute~manis~647~100~x
+manis~sugary/cute~648~100~x
 
-because~karena~645~100~x
-karena~because~646~100~x
+because~karena~649~100~x
+karena~because~650~100~x
 
-when~ketika~647~100~x
-ketika~when~648~100~x
+when~ketika~651~100~x
+ketika~when~652~100~x
 
-only/exclusively~hanya~649~100~x
-hanya~only/exclusively~650~100~x
+only/exclusively~hanya~653~100~x
+hanya~only/exclusively~654~100~x
 
-but~tapi~651~100~x
-tapi~but~652~100~x
+but~tapi~655~100~x
+tapi~but~656~100~x
 
-however~namun~653~100~x
-namun~however~654~100~x
+however~namun~657~100~x
+namun~however~658~100~x
 
-stand up~berdiri~655~100~x
-berdiri~stand up~656~100~x
+stand up~berdiri~659~100~x
+berdiri~stand up~660~100~x
 
-walk~berjalan~657~100~x
-berjalan~walk~658~100~x
+walk~berjalan~661~100~x
+berjalan~walk~662~100~x
 
-go home~pulang~659~100~x
-pulang~go home~660~100~x
+go home~pulang~663~100~x
+pulang~go home~664~100~x
 
-come back~kembali~661~100~x
-kembali~come back~662~100~x
+come back~kembali~665~100~x
+kembali~come back~666~100~x
 
-come/arrive~datang~663~100~x
-datang~come/arrive~664~100~x
+come/arrive~datang~667~100~x
+datang~come/arrive~668~100~x
 
-water~air (Indonesian)~665~100~x
-air (Indonesian)~water~666~100~x
+water~air (Indonesian)~669~100~x
+air (Indonesian)~water~670~100~x
 
-liquid/fluid~cairan~667~100~x
-cairan~liquid/fluid~668~100~x
+liquid/fluid~cairan~671~100~x
+cairan~liquid/fluid~672~100~x
 
-milk~susu~669~100~x
-susu~milk~670~100~x
+milk~susu~673~100~x
+susu~milk~674~100~x
 
-juice~jus~671~100~x
-jus~juice~672~100~x
+juice~jus~675~100~x
+jus~juice~676~100~x
 
-now~sekarang~673~100~x
-sekarang~now~674~100~x
+now~sekarang~677~100~x
+sekarang~now~678~100~x
 
-later~nanti~675~100~x
-nanti~later~676~100~x
+later~nanti~679~100~x
+nanti~later~680~100~x
 
-soon/shortly~segera~677~100~x
-segera~soon/shortly~678~100~x
+soon/shortly~segera~681~100~x
+segera~soon/shortly~682~100~x
 
-tomorrow~besok~679~100~x
-besok~tomorrow~680~100~x
+tomorrow~besok~683~100~x
+besok~tomorrow~684~100~x
 
-yesterday~kemarin~681~100~x
-kemarin~yesterday~682~100~x
+yesterday~kemarin~685~100~x
+kemarin~yesterday~686~100~x
 
-in the past~di masa lalu~683~100~x
-di masa lalu~in the past~684~100~x
+in the past~di masa lalu~687~100~x
+di masa lalu~in the past~688~100~x
 
-one hour~sejam~685~100~x
-sejam~one hour~686~100~x
+one hour~sejam~689~100~x
+sejam~one hour~690~100~x
 
-two hours~dua jam~687~100~x
-dua jam~two hours~688~100~x
+two hours~dua jam~691~100~x
+dua jam~two hours~692~100~x
 
-three hours~tiga jam~689~100~x
-tiga jam~three hours~690~100~x
+three hours~tiga jam~693~100~x
+tiga jam~three hours~694~100~x
 
-one minute~satu menti~691~100~NOT sementi
-satu menti~one minute~692~100~NOT sementi
+one minute~satu menti~695~100~NOT sementi
+satu menti~one minute~696~100~NOT sementi
 
-two minutes~dua menti~693~100~x
-dua menti~two minutes~694~100~x
+two minutes~dua menti~697~100~x
+dua menti~two minutes~698~100~x
 
-three minutes~tiga menti~695~100~x
-tiga menti~three minutes~696~100~x
+three minutes~tiga menti~699~100~x
+tiga menti~three minutes~700~100~x
 
-at what time?~jam berapa?~697~100~x
-jam berapa?~at what time?~698~100~x
+at what time?~jam berapa?~701~100~x
+jam berapa?~at what time?~702~100~x
 
-five o clock~jam lima~699~100~x
-jam lima~five o clock~700~100~x
+five o clock~jam lima~703~100~x
+jam lima~five o clock~704~100~x
 
-talk~bicara~701~100~x
-bicara~talk~702~100~x
+talk~bicara~705~100~x
+bicara~talk~706~100~x
 
-house~rumah~703~100~x
-rumah~house~704~100~x
+house~rumah~707~100~x
+rumah~house~708~100~x
 
-building~gedung~705~100~x
-gedung~building~706~100~x
+building~gedung~709~100~x
+gedung~building~710~100~x
 
-room/space~ruang~707~100~x
-ruang~room/space~708~100~x
+room/space~ruang~711~100~x
+ruang~room/space~712~100~x
 
-mouth~mulut~709~100~x
-mulut~mouth~710~100~x
+mouth~mulut~713~100~x
+mulut~mouth~714~100~x
 
-competition~kompentisi~711~100~x
-kompentisi~competition~712~100~x
+competition~kompentisi~715~100~x
+kompentisi~competition~716~100~x
 
-challenge~tantangan~713~100~x
-tantangan~challenge~714~100~x
+challenge~tantangan~717~100~x
+tantangan~challenge~718~100~x
 
-bird~burung~715~100~x
-burung~bird~716~100~x
+bird~burung~719~100~x
+burung~bird~720~100~x
 
-electricity~listrik~717~100~x
-listrik~electricity~718~100~x
+electricity~listrik~721~100~x
+listrik~electricity~722~100~x
 
-energy~energi~719~100~x
-energi~energy~720~100~x
+energy~energi~723~100~x
+energi~energy~724~100~x
 
-amazing/extraordinary~luar biasa~721~100~x
-luar biasa~amazing/extraordinary~722~100~x
+amazing/extraordinary~luar biasa~725~100~x
+luar biasa~amazing/extraordinary~726~100~x
 
-remove/erase~menghapus~723~100~x
-menghapus~remove/erase~724~100~x
+remove/erase~menghapus~727~100~x
+menghapus~remove/erase~728~100~x
 
-hope~berharap~725~100~x
-berharap~hope~726~100~x
+hope~berharap~729~100~x
+berharap~hope~730~100~x
 
-need/require~butuh~727~100~x
-butuh~need/require~728~100~x
+need/require~butuh~731~100~x
+butuh~need/require~732~100~x
 
-otter~berang-berang / anjing air~729~100~x
-berang-berang~otter~730~100~x
-anjing air~otter~731~100~x
+otter~berang-berang / anjing air~733~100~x
+berang-berang~otter~734~100~x
+anjing air~otter~735~100~x
 
-too/also~juga~732~100~x
-juga~too/also~733~100~x
+too/also~juga~736~100~x
+juga~too/also~737~100~x
 
-cut/chop/trim~memotong~734~100~x
-memotong~cut/chop/trim~735~100~x
+cut/chop/trim~memotong~738~100~x
+memotong~cut/chop/trim~739~100~x
 
-block~blok~736~100~x
-blok~block~737~100~x
+block~blok~740~100~x
+blok~block~741~100~x
 
-female~perempuan~738~100~x
-perempuan~female~739~100~x
+female~perempuan~742~100~x
+perempuan~female~743~100~x
 
-male~pria~740~100~x
-pria~male~741~100~x
+male~pria~744~100~x
+pria~male~745~100~x
 
-medicine/medication/cure~obat~742~100~x
-obat~medicine/medication/cure~743~100~x
+medicine/medication/cure~obat~746~100~x
+obat~medicine/medication/cure~747~100~x
 
-diabetes~diabetes~744~100~x
-diabetes~diabetes~745~100~x
+diabetes~diabetes~748~100~x
+diabetes~diabetes~749~100~x
 
-insulin~insulin~746~100~x
-insulin~insulin~747~100~x
+insulin~insulin~750~100~x
+insulin~insulin~751~100~x
 
-scary~menakutkan~748~100~x
-menakutkan~scary~749~100~x
+scary~menakutkan~752~100~x
+menakutkan~scary~753~100~x
 
-dangerous~berbahaya~750~100~x
-berbahaya~dangerous~751~100~x
+dangerous~berbahaya~754~100~x
+berbahaya~dangerous~755~100~x
 
-be careful~hati-hati~752~100~x
-hati-hati~be careful~753~100~x
+be careful~hati-hati~756~100~x
+hati-hati~be careful~757~100~x
 
-monster~raksasa~754~100~x
-raksasa~monster~755~100~x
+monster~raksasa~758~100~x
+raksasa~monster~759~100~x
 
-seasoning~bumbu~756~100~x
-bumbu~seasoning~757~100~x
+seasoning~bumbu~760~100~x
+bumbu~seasoning~761~100~x
 
-additional/extra~tambahan~758~100~x
-tambahan~additional/extra~759~100~x
+additional/extra~tambahan~762~100~x
+tambahan~additional/extra~763~100~x
 
-mushroom~jamur~760~100~x
-jamur~mushroom~761~100~x
+mushroom~jamur~764~100~x
+jamur~mushroom~765~100~x
 
-take~mengambil~762~100~x
-mengambil~take~763~100~x
+take~mengambil~766~100~x
+mengambil~take~767~100~x
 
-internet~internet~764~100~x
-internet~internet~765~100~x
+internet~internet~768~100~x
+internet~internet~769~100~x
 
-old~tua~766~100~x
-tua~old~767~100~x
+old~tua~770~100~x
+tua~old~771~100~x
 
-medium/moderate/average~sedang~768~100~x
-sedang~medium/moderate/average~770~100~x
+medium/moderate/average~sedang~772~100~x
+sedang~medium/moderate/average~773~100~x
 
-Explain what this is.~Jelaskan apa ini.~-1~0~x
-Jelaskan apa ini.~Explain what this is.~-1~0~x
+Explain what this is.~Jelaskan apa ini.~12~16~x
+Jelaskan apa ini.~Explain what this is.~13~17~x
 
-It is maybe true.~Mungkin itu benar.~-1~0~x
-Mungkin itu benar.~It is maybe true.~-1~0~x
+It is maybe true.~Mungkin itu benar.~11~15~x
+Mungkin itu benar.~It is maybe true.~14~15~x
+
+sometimes~terkadang~-1~0~x
+terkadang~sometimes~-1~0~x
+
+always~selalu~-1~0~x
+selalu~always~-1~0~x
